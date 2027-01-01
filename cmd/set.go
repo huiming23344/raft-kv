@@ -75,3 +75,11 @@ func (c *Set) IntoFrame() *network.Frame {
 func (c *Set) Name() string {
 	return SET
 }
+
+func (c *Set) Key() string {
+	return c.key
+}
+
+func (c *Set) Value() string {
+	return c.value
+}
